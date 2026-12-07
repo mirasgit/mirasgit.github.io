@@ -1,0 +1,3 @@
+# Replace this file's contents with the app-ads.txt lines from the LevelPlay dashboard
+# (Unity Cloud → LevelPlay → Setup → app-ads.txt). It must be served from the ROOT of the
+# developer website listed in Google Play, e.g. https://<username>.github.io/app-ads.txt
